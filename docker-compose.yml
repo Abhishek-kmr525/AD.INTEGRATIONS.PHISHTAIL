@@ -1,0 +1,11 @@
+services:
+  ad-integrations-phishtail:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ad-integrations-phishtail
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
